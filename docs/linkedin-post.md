@@ -1,6 +1,10 @@
 # LinkedIn post
 
-Use these sample screenshots with the post:
+Use this banner as the main post image:
+
+1. `docs/linkedin-banner.png`
+
+Optional extra screenshots:
 
 1. `docs/screenshots/01-load-export.png`
 2. `docs/screenshots/02-home.png`
