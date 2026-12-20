@@ -1,0 +1,9 @@
+{
+  "id": "300000000000000012",
+  "type": "GUILD_TEXT",
+  "name": "questions",
+  "guild": {
+    "id": "200000000000000001",
+    "name": "Weekend Study Group"
+  }
+}

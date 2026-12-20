@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Personal Discord exports and local viewer state
+package/
+Archive.zip
+uploads/
+archive_prefs.json
+invite_cache.json
+.discord-archive/

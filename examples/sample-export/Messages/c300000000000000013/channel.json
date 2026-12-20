@@ -1,0 +1,9 @@
+{
+  "id": "300000000000000013",
+  "type": "GUILD_TEXT",
+  "name": "lobby",
+  "guild": {
+    "id": "200000000000000002",
+    "name": "Game Night Club"
+  }
+}

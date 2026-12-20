@@ -1,0 +1,20 @@
+[
+  {
+    "ID": 5,
+    "Timestamp": "2026-03-01 09:00:00",
+    "Contents": "Can you send the reading list when you have a minute?",
+    "Attachments": ""
+  },
+  {
+    "ID": 6,
+    "Timestamp": "2026-03-01 09:15:00",
+    "Contents": "Here it is. Chapters 3 and 4 are the main ones.",
+    "Attachments": ""
+  },
+  {
+    "ID": 7,
+    "Timestamp": "2026-03-06 20:40:00",
+    "Contents": "I will bring snacks for the study session.",
+    "Attachments": ""
+  }
+]

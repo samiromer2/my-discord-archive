@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Discord Archive</title>
+    <link rel="stylesheet" href="/styles.css?v=11" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <button class="icon-btn hidden" id="backBtn" type="button" aria-label="Back">←</button>
+        <div class="brand">
+          <span class="logo" aria-hidden="true"></span>
+          <h1>My Discord Archive</h1>
+        </div>
+      </header>
+
+      <label class="search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Search servers, people or messages..."
+          autocomplete="off"
+        />
+      </label>
+
+      <main id="view" class="view">
+        <p class="muted">Loading your Discord history…</p>
+      </main>
+    </div>
+    <script src="/app.js?v=11"></script>
+  </body>
+</html>
