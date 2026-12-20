@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-My Discord Archive
+Discord Data Export Viewer
 Local viewer for a Discord data export. Nothing is uploaded.
 Run: python3 server.py
 """
@@ -22,7 +22,7 @@ WEB = ROOT / "web"
 SAMPLE_EXPORT = ROOT / "examples" / "sample-discord-export.zip"
 HOST = "127.0.0.1"
 PORT = int(os.environ.get("PORT", "8765"))
-APP_TITLE = "My Discord Archive"
+APP_TITLE = "Discord Data Export Viewer"
 DATA_DIR = Path(os.environ.get("DISCORD_ARCHIVE_DATA", ROOT)).expanduser()
 PREFS_PATH = DATA_DIR / "archive_prefs.json"
 INVITE_CACHE = DATA_DIR / "invite_cache.json"

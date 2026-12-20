@@ -1,6 +1,8 @@
-# My Discord Archive
+# Discord Data Export Viewer
 
-A local viewer for a Discord data export. After Discord sends your data package, you run a small Python app, upload the ZIP in your browser, and browse your servers, people, and messages on your own computer.
+A local viewer for a Discord data export. After you download your Discord data package, this app opens that ZIP in your browser and shows your servers, people, and messages more clearly than the raw downloaded files.
+
+Use it when you want to view a Discord data export, browse a Discord data package, or read Discord chat history from the ZIP Discord sends you.
 
 Nothing is uploaded to the internet. The viewer reads the export on your machine and opens at [http://127.0.0.1:8765](http://127.0.0.1:8765).
 

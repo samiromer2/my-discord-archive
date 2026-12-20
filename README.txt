@@ -1,4 +1,4 @@
-My Discord Archive
+Discord Data Export Viewer
 
 See README.md for setup, privacy notes, and how to use the viewer.
 

@@ -77,6 +77,7 @@ select {
   margin: 0;
   font-size: 20px;
   font-weight: 700;
+  line-height: 1.2;
 }
 
 .logo {
@@ -433,5 +434,9 @@ select {
 
   .invite-form {
     flex-direction: column;
+  }
+
+  .brand h1 {
+    font-size: 17px;
   }
 }

@@ -9,17 +9,14 @@ Use these sample screenshots with the post:
 
 ---
 
-I built a small open-source tool for reading a Discord data export on your own computer.
+I made a fun little weekend project: a Discord data export viewer.
 
-Discord lets you request a copy of your data, but the ZIP that arrives is hard to browse. My Discord Archive turns that export into a local web viewer:
+You know that moment when Discord finally emails your data package, and then you open the ZIP and it is just a pile of JSON? Yeah. The downloaded files are hard to read. I wanted a nicer way to look through them.
 
-1. Request your data from Discord and download the ZIP.
-2. Run `python3 server.py`.
-3. Upload the ZIP in the browser.
-4. Search servers, people, and messages, open a conversation in Discord, and hide records you do not want to keep.
+So I built Discord Data Export Viewer. You run a small Python app, upload the ZIP, and browse your servers, people, and messages in a clean web page. You can search, sort by message count, jump back into Discord, and hide the stuff you do not want to keep.
 
-The viewer stays on your machine. It does not upload your history.
+The best part: it all stays on your computer. No upload, no cloud, just your export and a browser tab.
 
-GitHub: https://github.com/samiromer2/my-discord-archive
+Try it here: https://github.com/samiromer2/my-discord-archive
 
-#opensource #python #discord #privacy
+#funproject #weekendproject #opensource #python #discord #discordexport #discorddata #webdev #privacy #buildinpublic #coding #sideproject

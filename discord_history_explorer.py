@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Discord History Explorer
+Discord Data Export Viewer
 Reads a Discord data export ZIP locally. No network, database, or third-party packages.
 Run: python3 discord_history_explorer.py
 """
@@ -8,7 +8,7 @@ import json, zipfile, tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 from pathlib import Path
 
-APP_TITLE = "Discord History Explorer"
+APP_TITLE = "Discord Data Export Viewer"
 
 class DiscordExplorer:
     def __init__(self, root):
@@ -36,7 +36,7 @@ class DiscordExplorer:
 
         top = ttk.Frame(self.root, padding=(14, 12))
         top.pack(fill="x")
-        ttk.Label(top, text="Discord History Explorer", style="Header.TLabel").pack(side="left")
+        ttk.Label(top, text="Discord Data Export Viewer", style="Header.TLabel").pack(side="left")
         ttk.Button(top, text="Open Discord ZIP…", command=self.open_zip).pack(side="right")
         self.file_label = ttk.Label(top, text="No export loaded", style="Sub.TLabel")
         self.file_label.pack(side="right", padx=14)
